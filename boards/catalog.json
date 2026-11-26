@@ -1,0 +1,40 @@
+{
+    "esp32": {
+        "waveshare-esp32-p4-eth": {
+            "docs": "https://docs.waveshare.com/ESP32-P4-ETH",
+            "photo": "https://www.waveshare.com/media/catalog/product/e/s/esp32-p4-eth-1.jpg"
+        },
+        "waveshare-esp32-p4-pico": {
+            "docs": "https://docs.waveshare.com/ESP32-P4-Pico",
+            "photo": "https://www.waveshare.com/media/catalog/product/e/s/esp32-p4-pico-1.jpg"
+        },
+        "waveshare-esp32-p4-wifi6": {
+            "docs": "https://docs.waveshare.com/ESP32-P4-WIFI6",
+            "photo": "https://www.waveshare.com/media/catalog/product/e/s/esp32-p4-wifi6-1.jpg"
+        },
+        "waveshare-esp32-p4-wifi6-touch-lcd-5": {
+            "docs": "https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-5",
+            "photo": "https://www.waveshare.com/media/catalog/product/e/s/esp32-p4-wifi6-touch-lcd-5-1.jpg"
+        },
+        "waveshare-esp32-s3-eth": {
+            "docs": "https://docs.waveshare.com/ESP32-S3-ETH",
+            "photo": "https://www.waveshare.com/media/catalog/product/e/s/esp32-s3-eth-1.jpg"
+        },
+        "waveshare-esp32-s3-touch-lcd-1.85b": {
+            "docs": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B",
+            "photo": "https://www.waveshare.com/media/catalog/product/e/s/esp32-s3-touch-lcd-1.85b-1.jpg"
+        },
+        "waveshare-esp32-s3-touch-lcd-5b": {
+            "docs": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-5",
+            "photo": "https://www.waveshare.com/media/catalog/product/e/s/esp32-s3-touch-lcd-5-1.jpg"
+        },
+        "waveshare-esp32-s3-zero": {
+            "docs": "https://docs.waveshare.com/ESP32-S3-Zero",
+            "photo": "https://www.waveshare.com/media/catalog/product/e/s/esp32-s3-zero-1_2.jpg"
+        },
+        "waveshare-esp32-s3-zero-n8r8": {
+            "docs": "https://docs.waveshare.com/ESP32-S3-Zero",
+            "photo": "https://www.waveshare.com/media/catalog/product/e/s/esp32-s3-zero-1_2.jpg"
+        }
+    }
+}

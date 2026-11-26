@@ -1,0 +1,13 @@
+{
+  "name": "php-baremetal/boards-waveshare",
+  "description": "Board files of the Waveshare for php-baremetal: chip, memory, console and the on-board peripherals with their pins.",
+  "type": "bm-boards",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Gianfrancesco Aurecchia",
+      "email": "gianfri@php-baremetal.com"
+    }
+  ],
+  "require": {}
+}
